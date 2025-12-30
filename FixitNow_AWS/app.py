@@ -24,7 +24,7 @@ logger = logging.getLogger(__name__)
 AWS_REGION = 'us-east-1'
 USERS_TABLE = 'fixitnow_user'
 SERVICES_TABLE = 'fixitnow_service'
-SNS_TOPIC_ARN = "arn:aws:sns:us-east-1:941377135521:FixItNow_Topic"
+SNS_TOPIC_ARN = "arn:aws:sns:us-east-1:688567285121:FixItNow_Topic"
 
 # Initialize AWS clients
 try:
@@ -863,4 +863,5 @@ if __name__ == '__main__':
     print("FixItNow Flask App Starting...")
     
     app.run(debug=True, host='0.0.0.0', port=5000)
+
 
